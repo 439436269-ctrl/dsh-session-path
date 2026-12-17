@@ -1,7 +1,7 @@
 {
   "name": "dsh-session-path",
-  "version": "0.1.4",
-  "description": "DeepSeek Harness plugin: copy a session's log path (and an agent-readable handoff) so another session can read it and continue the work.",
+  "version": "0.1.5",
+  "description": "[DSH 0.3.0-rc.3 ✓] DeepSeek Harness plugin: copy a session's log path (and an agent-readable handoff) so another session can read it and continue the work.",
   "type": "module",
   "license": "MIT",
   "keywords": [
@@ -68,7 +68,8 @@
         "0.2.0-rc.2": "compatible",
         "0.2.1-rc.2": "compatible",
         "0.2.2-rc.1": "compatible",
-        "0.3.0-rc.2": "compatible"
+        "0.3.0-rc.2": "compatible",
+        "0.3.0-rc.3": "compatible"
       }
     }
   },
